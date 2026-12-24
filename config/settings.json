@@ -1,0 +1,32 @@
+{
+    "minecraft_version": "1.21.11",
+    "host": "127.0.0.1",
+    "port": 25565,
+    "auth": "offline",
+    "mindserver_port": 8080,
+    "auto_open_ui": false,
+
+    "base_profile": "survival",
+    "profiles": ["../config/atlas.json", "../config/blaze.json"],
+
+    "use_function_calling": true,
+    "use_brain_agent": false,
+    "decisions": { "enabled": false },
+    "andy_data_sharing": false,
+
+    "allow_insecure_coding": false,
+    "blocked_actions": [
+        "!newAction", "!searchWiki", "!clearChat", "!stfu", "!restart", "!modes", "!setMode", "!showVillagerTrades", "!tradeWithVillager", "!attackPlayer", "!lookAtPlayer", "!lookAtPosition", "!scanBlocks", "!blockAt", "!searchSkills", "!clearFurnace", "!digDown", "!stay", "!moveAway", "!fillBlocks", "!followPlayer", "!discard", "!help"
+    ],
+    "allow_vision": false,
+    "render_bot_view": false,
+
+    "extra_modules": ["route", "act_not_talk", "quick_notes", "survive_night", "open_talk"],
+    "world_memory": true,
+    "load_memory": true,
+    "max_messages": 15,
+    "language": "en",
+    "speak": false,
+    "init_message": "You have just entered the world. Check your inventory with a tool, then greet everyone in one short sentence.",
+    "log_all_prompts": false
+}
