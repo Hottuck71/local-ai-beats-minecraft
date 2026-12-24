@@ -130,6 +130,10 @@ To change a name, edit `config/atlas.json` and `config/blaze.json` (the name is 
 - **Small models like to announce things and then do nothing.** Asking again at once, and cleaning that habit out of the history, fixed most of it.
 - **Let them talk on the side.** When a conversation could stop the work, the work stopped.
 
+## License
+
+[MIT](LICENSE): you may use, change and share this code if you keep the copyright notice. Minecraft, Mindcraft CE, Ollama and the AI model are not part of this repository and have their own licenses.
+
 ## Credits
 
 [Mindcraft CE](https://github.com/mindcraft-ce/mindcraft-ce) and the original Mindcraft (MIT), [Mineflayer](https://github.com/PrismarineJS/mineflayer), [Ollama](https://ollama.com), and Google's Gemma model. The add-on code was written with Claude Code.
